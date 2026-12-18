@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Sourodeep Kundu — Rust search &amp; ML systems, agentic AI, quantum computing, and dependable software. VIT Vellore M.Tech CSE &amp; Philips R&amp;D Bengaluru."
+    />
+    <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1318" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://sourodeepkundu2025-hub.github.io/" />
+    <title>Sourodeep Kundu — Research &amp; Systems Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">SOURODEEP KUNDU <span>RESEARCH · SYSTEMS</span></a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#rust-suite">Rust Search ML</a>
+          <a href="#labs">Public Labs</a>
+          <a href="#publications">Publications</a>
+          <a href="#patents">Patents &amp; Design</a>
+          <a href="#portfolios">Portfolios</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero container" aria-labelledby="hero-title">
+        <p class="eyebrow">VIT VELLORE · M.TECH CSE (CGPA 9.28/10, RANK 3) · PHILIPS R&amp;D BENGALURU</p>
+        <h1 id="hero-title">From models to inspectable, low-latency systems.</h1>
+        <p class="lead">
+          I build retrieval engines, quantized rerankers, conformal citation verification pipelines,
+          agentic software harnesses, and reproducible quantum-systems benchmarks. Currently pursuing
+          an <strong>M.Tech. in Computer Science &amp; Engineering at VIT Vellore</strong> (Dept. Rank 3,
+          Chancellor’s Merit List, 2025–2027) alongside an <strong>SDE Apprenticeship in AI, Healthcare
+          &amp; Android at Philips R&amp;D Bengaluru</strong> (May 2026 – May 2027; public summaries
+          describe transferable engineering only).
+        </p>
+
+        <div id="portfolios" class="cta-row" aria-label="Portfolios and primary profiles">
+          <a class="btn btn-primary" href="/formal-portfolio/">Formal Academic Portfolio <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="/portfolio/">Visual Web Résumé <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/sourodeepkundu2025-hub">GitHub @sourodeepkundu2025-hub <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <ul class="profile-links" aria-label="Academic and contact links">
+          <li><a href="https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&amp;hl=en">Google Scholar ↗</a></li>
+          <li><a href="https://orcid.org/0009-0001-1249-7136">ORCID 0009-0001-1249-7136 ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/sourodeep-kundu-460b69270/">LinkedIn ↗</a></li>
+          <li><a href="https://www.researchgate.net/profile/Sourodeep-Kundu">ResearchGate ↗</a></li>
+          <li><a href="mailto:sourodeepkundu9@gmail.com">sourodeepkundu9@gmail.com</a></li>
+        </ul>
+
+        <dl class="metrics-strip" aria-label="Verified record summary">
+          <div>
+            <dt>Rust Search ML Flagships</dt>
+            <dd>3 Crates</dd>
+          </div>
+          <div>
+            <dt>Peer-Reviewed DOIs</dt>
+            <dd>9 Works</dd>
+          </div>
+          <div>
+            <dt>Preprint (Separate)</dt>
+            <dd>1 DOI</dd>
+          </div>
+          <div>
+            <dt>CGPDTM Published Apps + Design</dt>
+            <dd>8 + 1</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="rust-suite" class="section container" aria-labelledby="rust-title">
+        <div class="section-head">
+          <p class="eyebrow">FLAGSHIP RUST SYSTEMS · SEARCH &amp; ML INFRASTRUCTURE</p>
+          <h2 id="rust-title">Rust Search ML Suite</h2>
+          <p class="section-intro">
+            Three standalone, reproducible Rust workspaces engineered for hybrid retrieval,
+            quantized multi-stage reranking, and risk-controlled citation grounding.
+          </p>
+        </div>
+
+        <div class="card-grid card-grid-3">
+          <article class="card card-accent">
+            <p class="tag">HYBRID RETRIEVAL · RUST</p>
+            <h3>wandfuse</h3>
+            <p>
+              Block-Max WAND BM25+ lexical index combined with FP32, SQ8, and BQ1 bitpacked HNSW
+              vector search, zero-ML <strong>Entropy-Dispersion Adaptive Fusion (EDAF)</strong>,
+              and an Anytime SLA latency controller with dual-build SHA-256 index determinism.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/wandfuse">Repository &amp; Benchmarks ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-accent">
+            <p class="tag">RERANKING &amp; QUANTIZATION · RUST</p>
+            <h3>quantcascade</h3>
+            <p>
+              Multi-precision (FP32, FP16-sim, per-channel INT8/SmoothQuant, groupwise INT4)
+              ColBERT late-interaction MaxSim paired with a MarginMSE-distilled cross-interaction
+              cascade reranker and automated 3D (nDCG@10, p95 latency, memory) Pareto frontier engine.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/quantcascade">Repository &amp; Benchmarks ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-accent">
+            <p class="tag">CITATION FAITHFULNESS · RUST + MCP</p>
+            <h3>rc-cite</h3>
+            <p>
+              Rust successor to Evidence Gate Lab: atomic claim splitting, deterministic D4/D5
+              numeric/unit/inequality/negation hard veto, cross-evidence conflict detection,
+              <strong>Split-Conformal Risk-Controlled abstention (RC-Cite)</strong>, and a native
+              JSON-RPC 2.0 stdio MCP server.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/rc-cite">Repository &amp; MCP Server ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="labs" class="section container" aria-labelledby="labs-title">
+        <div class="section-head">
+          <p class="eyebrow">OPEN-SOURCE REPOSITORIES &amp; INTERACTIVE DEMOS</p>
+          <h2 id="labs-title">Public Research Labs &amp; Reproducible Artifacts</h2>
+          <p class="section-intro">
+            Runnable browser instruments, contract-driven LLM harnesses, and sanitized quantum
+            simulation and hardware benchmark artifacts.
+          </p>
+        </div>
+
+        <div class="card-grid card-grid-2">
+          <article class="card">
+            <p class="tag">LIVE INTERACTIVE LAB · JAVASCRIPT</p>
+            <h3>Evidence Gate Lab</h3>
+            <p>
+              Offline evidence retrieval, word budgets, verified quote provenance, and explicit
+              abstention with an inspectable decision trace.
+            </p>
+            <div class="card-links">
+              <a href="/evidence-gate-lab/">Live Demo ↗</a>
+              <a href="https://github.com/sourodeepkundu2025-hub/evidence-gate-lab">Source Code ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tag">LIVE INTERACTIVE LAB · JAVASCRIPT</p>
+            <h3>Circuit Route Lab</h3>
+            <p>
+              Interactive 2D nearest-neighbor SWAP circuit routing and three-qubit statevector
+              ideal teleportation reference simulator.
+            </p>
+            <div class="card-links">
+              <a href="/circuit-route-lab/">Live Demo ↗</a>
+              <a href="https://github.com/sourodeepkundu2025-hub/circuit-route-lab">Source Code ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tag">AGENTIC AI EVALUATION · PYTHON</p>
+            <h3>Agent Reliability Lab</h3>
+            <p>
+              Stateful tool-failure recovery evaluation under matched call budgets: typed fault
+              traces, idempotent replay, paired uncertainty, and strong-baseline null analysis.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/agent-reliability-lab">Repository ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tag">LLM HARNESS &amp; MCP · PYTHON</p>
+            <h3>Academic Prose Humanizer v3</h3>
+            <p>
+              Cross-platform, contract-driven 9-event LLM harness with a 21-tool JSON-RPC 2.0 MCP
+              server, declarative TOML hooks, SHA-256 prose locks, and stylometry checks.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/academic-prose-humanizer">Repository ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tag">QUANTUM INTERCONNECTS &amp; QEC · PYTHON</p>
+            <h3>DEQUINT Modular Interconnect &amp; Research</h3>
+            <p>
+              Confirmatory modular quantum interconnect engines, Stim/PyMatching decoded surface-code
+              QEC benchmarks, sanitized IBM Heron r2 counts, and SeQUeNCe 1.3.0 baseline archive.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/dequint-modular-interconnect">Confirmatory Suite ↗</a>
+              <a href="https://github.com/sourodeepkundu2025-hub/dequint-research">Baseline Archive ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tag">QUANTUM COMPILATION &amp; ROUTING · PYTHON</p>
+            <h3>CalFrame Artifact &amp; AURA-Q Data</h3>
+            <p>
+              Sanitized three-QPU IBM Heron r2 Pauli-frame / OpenQASM 3 dynamic compilation results
+              alongside curated feasibility-aware QPU routing benchmarks with abstention controls.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/sourodeepkundu2025-hub/calframe-results-artifact">CalFrame Artifact ↗</a>
+              <a href="https://github.com/sourodeepkundu2025-hub/aura-q-data">AURA-Q Data ↗</a>
+              <a href="https://github.com/sourodeepkundu2025-hub/claude-cli-guide">Claude CLI Guide ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="publications" class="section container" aria-labelledby="pub-title">
+        <div class="section-head">
+          <p class="eyebrow">VERIFIED BIBLIOGRAPHY · STRICT PEER-REVIEWED VS PREPRINT SEPARATION</p>
+          <h2 id="pub-title">Published Research (9 Peer-Reviewed DOIs)</h2>
+          <p class="section-intro">
+            Nine peer-reviewed journal, conference, and book-chapter publications with live
+            publisher DOIs. Preprints and manuscripts under review are tracked separately below.
+          </p>
+        </div>
+
+        <ol id="peer-reviewed-list" class="pub-list">
+          <li>
+            <span class="pub-venue">Frontiers in Artificial Intelligence · Vol. 9, Art. 1932714 (2026 · Equal First Author)</span>
+            <strong>HQFL-QNet: Hybrid Quantum Federated Learning with QCNN-AAE Representations and Tensor-Based Optimization</strong>
+            <a href="https://doi.org/10.3389/frai.2026.1932714">DOI 10.3389/frai.2026.1932714 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">Springer LNNS 1571 · COMSYS 2024 Proceedings (2026)</span>
+            <strong>Enhanced Quantum Circuit Layout Optimization: A 2D Nearest Neighbour Approach Leveraging K-Means Clustering and A* Swapping</strong>
+            <a href="https://doi.org/10.1007/978-981-95-0497-8_39">DOI 10.1007/978-981-95-0497-8_39 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">IEEE · NETCRYPT 2025 (First Author)</span>
+            <strong>QEA-FAD: Quantum Enhanced Autoencoders for Anomaly Detection in Finance and Healthcare</strong>
+            <a href="https://doi.org/10.1109/NETCRYPT65877.2025.11102801">DOI 10.1109/NETCRYPT65877.2025.11102801 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">Springer LNEE 1234 · VDAT 2023 (Online 2024 / Print 2025)</span>
+            <strong>A 2D Transformation Technique for Nearest Neighbor Realization of Quantum Circuits</strong>
+            <a href="https://doi.org/10.1007/978-981-97-5269-0_23">DOI 10.1007/978-981-97-5269-0_23 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">IEEE · 4th AESPC 2024 (First Author)</span>
+            <strong>QEFMLA-FIDO: Quantum Evolution Formulation for ML Advancement: Fidelity-Improved Data Optimization</strong>
+            <a href="https://doi.org/10.1109/AESPC63931.2024.10871986">DOI 10.1109/AESPC63931.2024.10871986 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">IEEE · IC-SIT 2024 (First Author · Best Paper Award)</span>
+            <strong>QLSTM4FM: Quantum Assisted Long Short-Term Memory Framework for Financial Market Trend Forecasting</strong>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1109/IC-SIT63503.2024.10862667">DOI 10.1109/IC-SIT63503.2024.10862667 ↗</a>
+              <a href="https://i24.ic-sit.in/best-paper/">Official Best Paper Award ↗</a>
+            </span>
+          </li>
+          <li>
+            <span class="pub-venue">IEEE · 28th VDAT 2024</span>
+            <strong>An Improved Circuit Transformation Technique for Nearest Neighbor Implementation of Quantum Circuits</strong>
+            <a href="https://doi.org/10.1109/VDAT63601.2024.10705747">DOI 10.1109/VDAT63601.2024.10705747 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">Springer LNNS 974 · COMSYS 2023 (2024)</span>
+            <strong>A 2D-Based Synthesis Strategy for Nearest Neighbor Transformation of Quantum Circuits</strong>
+            <a href="https://doi.org/10.1007/978-981-97-2611-0_40">DOI 10.1007/978-981-97-2611-0_40 ↗</a>
+          </li>
+          <li>
+            <span class="pub-venue">CRC Press · Big Data Computing, Ch. 13 (2023)</span>
+            <strong>Mapping of Nearest Neighbor-Based Quantum Circuits into 2D</strong>
+            <a href="https://doi.org/10.1201/9781032634050-13">DOI 10.1201/9781032634050-13 ↗</a>
+          </li>
+        </ol>
+
+        <div class="sub-block">
+          <h3>Preprint (Tracked Separately from Peer-Reviewed Works)</h3>
+          <ul id="preprint-list" class="pub-list pub-list-compact">
+            <li>
+              <span class="pub-venue">Research Square Preprint · Jan 2026 (Sole Author · Not Peer-Reviewed)</span>
+              <strong>Q-PACT: Quantum-Parallel Agentic Coordination Toolkit</strong>
+              <a href="https://doi.org/10.21203/rs.3.rs-8492548/v1">DOI 10.21203/rs.3.rs-8492548/v1 ↗</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="patents" class="section container" aria-labelledby="patents-title">
+        <div class="section-head">
+          <p class="eyebrow">OFFICIAL CGPDTM WEEKLY GAZETTE RECORDS</p>
+          <h2 id="patents-title">Published Indian Patent Applications &amp; Industrial Design</h2>
+          <p class="section-intro">
+            Verified against Government of India CGPDTM Weekly Patent &amp; Design Journals.
+            Published patent applications are distinct from granted patents.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="records-table">
+            <thead>
+              <tr>
+                <th scope="col">Application / Design No.</th>
+                <th scope="col">Title &amp; Focus</th>
+                <th scope="col">Official Status &amp; Gazette</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-kind="patent"><td><code>202641123667</code></td><td><strong>RetinaQ-SAGE</strong> — Selective Measured-Reset Quantum Reservoir Processing in Longitudinal Retinal Response Forecasting</td><td>Published Patent Application · 2026-10-23 (CGPDTM 43/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641115417</code></td><td><strong>QRS-Capsule</strong> — Method for Securing a Medical Image Using Quantum Syndrome-Control and Reversible Watermarking</td><td>Published Patent Application · 2026-10-02 (CGPDTM 40/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641104991</code></td><td><strong>NeuroQ-Wound</strong> — Quantum-Orchestrated Diabetic Foot Ulcer Assessment, Risk Calibration &amp; Reliability-Based Routing</td><td>Published Patent Application · 2026-09-11 (CGPDTM 37/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641102793</code></td><td><strong>Edge-RUL</strong> — Budget-Calibrated Pre-Circuit Quantum Assistance for Edge Remaining-Useful-Life Estimation</td><td>Published Patent Application · 2026-09-04 (CGPDTM 36/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641096866</code></td><td><strong>HQFL-QNet</strong> — Secure Quantum-Assisted Federated Learning Using QCNN-AAE Latent Compression &amp; Tensor-PUBO Optimization</td><td>Published Patent Application · 2026-08-14 (CGPDTM 33/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641089939</code></td><td><strong>QL-GASNet</strong> — Hybrid Quantum-Classical Leukemia Screening System with GAN, QSVM, QLSTM, Digital Twin &amp; Explainable Diagnostics</td><td>Published Patent Application · 2026-07-31 (CGPDTM 31/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641068186</code></td><td><strong>DEQUINT</strong> — Quantum Interconnect System for Multi-Core Quantum Processors</td><td>Published Patent Application · 2026-06-05 (CGPDTM 23/2026)</td></tr>
+              <tr data-kind="patent"><td><code>202641067679</code></td><td><strong>QC-GENScan</strong> — Hybrid Quantum-Classical System for Automated Brain Tumor Screening</td><td>Published Patent Application · 2026-06-05 (CGPDTM 23/2026)</td></tr>
+              <tr data-kind="design"><td><code>435501-001</code></td><td><strong>AI-SCOPE</strong> — AI-Based Device for Detection of Sports Pressure Injuries (Locarno Class 10-04, KIIT-TBI)</td><td>Registered Industrial Design · 2024-12-20 (Design Journal 51/2024)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Sourodeep Kundu · VIT Vellore · Zero trackers, zero third-party scripts.</p>
+        <p class="footer-links">
+          <a href="/formal-portfolio/">Formal Portfolio</a> ·
+          <a href="/portfolio/">Visual Portfolio</a> ·
+          <a href="https://github.com/sourodeepkundu2025-hub">GitHub</a> ·
+          <a href="https://scholar.google.com/citations?user=n7Fe3fsAAAAJ&amp;hl=en">Scholar</a> ·
+          <a href="https://orcid.org/0009-0001-1249-7136">ORCID</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
